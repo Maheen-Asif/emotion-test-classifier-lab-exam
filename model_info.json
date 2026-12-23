@@ -1,0 +1,9 @@
+{
+  "best_model": "LinearSVC",
+  "classes": [
+    "anger",
+    "fear",
+    "joy",
+    "sadness"
+  ]
+}
